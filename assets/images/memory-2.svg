@@ -1,0 +1,31 @@
+<!-- Placeholder Illustration: Coffee Dates & Walks -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1df"/>
+      <stop offset="100%" stop-color="#ffdce8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg2)"/>
+  <ellipse cx="200" cy="315" rx="165" ry="52" fill="#e6b89c"/>
+  <ellipse cx="200" cy="305" rx="165" ry="46" fill="#f7d9c4"/>
+  <path d="M135 190 Q125 168 140 150 Q150 135 138 118" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M260 190 Q270 168 255 150 Q245 135 258 118" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="140" cy="278" rx="48" ry="14" fill="#fff"/>
+  <path d="M102 222 L178 222 L168 272 Q140 282 112 272 Z" fill="#ffffff"/>
+  <path d="M175 230 Q195 230 194 248 Q193 262 172 260" stroke="#ffffff" stroke-width="7" fill="none"/>
+  <ellipse cx="140" cy="222" rx="38" ry="11" fill="#c68b59"/>
+  <path d="M140 220 C140 216 132 215 132 220 C132 224 140 227 140 227 C140 227 148 224 148 220 C148 215 140 216 140 220 Z" fill="#fff7ee"/>
+  <ellipse cx="262" cy="278" rx="48" ry="14" fill="#fff"/>
+  <path d="M224 222 L300 222 L290 272 Q262 282 234 272 Z" fill="#ffd1e3"/>
+  <path d="M297 230 Q317 230 316 248 Q315 262 294 260" stroke="#ffd1e3" stroke-width="7" fill="none"/>
+  <ellipse cx="262" cy="222" rx="38" ry="11" fill="#a86a4c"/>
+  <path d="M262 220 C262 216 254 215 254 220 C254 224 262 227 262 227 C262 227 270 224 270 220 C270 215 262 216 262 220 Z" fill="#fff"/>
+  <ellipse cx="202" cy="312" rx="38" ry="12" fill="#fff"/>
+  <path d="M178 308 Q202 290 226 308 Q202 315 178 308 Z" fill="#e09f5a"/>
+  <g fill="#ff6b9e">
+    <path d="M200 72 L205 84 L217 89 L205 94 L200 106 L195 94 L183 89 L195 84 Z"/>
+    <circle cx="95" cy="110" r="4" fill="#f5b851"/>
+    <circle cx="315" cy="120" r="5" fill="#f5b851"/>
+  </g>
+</svg>

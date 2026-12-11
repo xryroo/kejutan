@@ -1,0 +1,17 @@
+<!-- Placeholder Illustration: Flower Bouquet -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#fff0f6"/>
+  <circle cx="200" cy="200" r="145" fill="#ffe1ee"/>
+  <polygon points="125,215 275,215 225,355 175,355" fill="#f7c6d9"/>
+  <polygon points="145,215 255,215 215,355 185,355" fill="#ffd9e8"/>
+  <rect x="174" y="295" width="52" height="14" rx="7" fill="#ff4785"/>
+  <circle cx="200" cy="302" r="10" fill="#ff2e73"/>
+  <ellipse cx="145" cy="185" rx="28" ry="12" transform="rotate(-35 145 185)" fill="#89c997"/>
+  <ellipse cx="255" cy="185" rx="28" ry="12" transform="rotate(35 255 185)" fill="#89c997"/>
+  <g>
+    <circle cx="165" cy="165" r="30" fill="#ff6b9e"/><circle cx="165" cy="165" r="16" fill="#ff94b8"/>
+    <circle cx="235" cy="165" r="30" fill="#ff6b9e"/><circle cx="235" cy="165" r="16" fill="#ff94b8"/>
+    <circle cx="200" cy="135" r="34" fill="#ff4785"/><circle cx="200" cy="135" r="18" fill="#ff85b3"/>
+    <circle cx="200" cy="192" r="28" fill="#ff7aa8"/><circle cx="200" cy="192" r="14" fill="#ffb8d1"/>
+  </g>
+</svg>

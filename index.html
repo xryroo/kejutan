@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0d0a1a" />
+    <title>Maaf Telat ucapin Anniversary ya Sayang ❤️ — Kejutan Untukmu</title>
+
+    <!-- Google Fonts: Playfair Display, Quicksand, Courier Prime -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script>
+      if (new URLSearchParams(window.location.search).get("start") === "1") {
+        document.documentElement.classList.add("direct-start");
+      }
+    </script>
+
+    <!-- Libraries via CDN -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+      defer
+    ></script>
+  </head>
+  <body class="stage-0-active">
+    <!-- Background Audio Element (Graceful Web Audio fallback in app.js if missing) -->
+    <audio id="bg-audio" loop preload="auto"></audio>
+
+    <!-- Persistent Starry Night & Fairy Lights Backdrop (Visible in Stages 0, 2, 3, 4) -->
+    <div id="starry-backdrop" class="starry-backdrop" aria-hidden="true">
+      <div id="stars-layer" class="stars-layer"></div>
+      <svg
+        id="constellation-layer"
+        class="constellation-layer"
+        viewBox="0 0 1200 700"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <!-- Delicate romantic constellations -->
+        <g class="constellation-group">
+          <polyline points="140,150 210,115 280,145 245,215 170,220 140,150" />
+          <polyline points="860,110 920,85 985,120 945,190 885,175 860,110" />
+          <polyline points="520,85 565,55 615,85 595,135 540,135 520,85" />
+          <circle cx="140" cy="150" r="2.5" />
+          <circle cx="210" cy="115" r="3" />
+          <circle cx="280" cy="145" r="2" />
+          <circle cx="245" cy="215" r="2.5" />
+          <circle cx="170" cy="220" r="2" />
+          <circle cx="860" cy="110" r="2.5" />
+          <circle cx="920" cy="85" r="3" />
+          <circle cx="985" cy="120" r="2.5" />
+          <circle cx="945" cy="190" r="2" />
+          <circle cx="885" cy="175" r="2.5" />
+          <circle cx="520" cy="85" r="2" />
+          <circle cx="565" cy="55" r="3" />
+          <circle cx="615" cy="85" r="2" />
+          <circle cx="595" cy="135" r="2.5" />
+          <circle cx="540" cy="135" r="2" />
+        </g>
+      </svg>
+      <div id="fairy-lights" class="fairy-lights"></div>
+      <div class="ambient-nebula nebula-pink"></div>
+      <div class="ambient-nebula nebula-gold"></div>
+    </div>
+
+    <!-- Floating Audio Toggle Widget -->
+    <button
+      id="audio-widget"
+      class="audio-widget is-hidden"
+      type="button"
+      aria-label="Toggle Background Music"
+    >
+      <span class="audio-eq" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span id="audio-status-text" class="audio-status-text"
+        >🎵 Playing: Our Favorite Song</span
+      >
+    </button>
+
+    <!-- =========================================================
+       STAGE 0: Scannable QR Code Entry & Start Trigger
+       ========================================================= -->
+    <section
+      id="stage-0"
+      class="stage stage-active"
+      aria-label="Intro & QR Entry"
+    >
+      <div class="stage-center">
+        <div class="glass-card entry-card">
+          <div class="entry-badge">✨ Belated Anniversary Surprise</div>
+          <h1 class="entry-title">Ada Pesan Kecil Buat Kamu...</h1>
+          <p class="entry-subtitle">
+            Scan QR Code ini lewat kamera HP kamu, atau langsung ketuk tombol di
+            bawah untuk membuka kejutan.
+          </p>
+
+          <div class="qr-showcase">
+            <div class="qr-frame">
+              <div
+                id="qr-code-box"
+                class="qr-code-box"
+                aria-label="QR Code menuju halaman ini"
+              ></div>
+              <div class="qr-heart-pin" aria-hidden="true">❤️</div>
+            </div>
+            <p id="qr-caption" class="qr-caption">
+              Scan atau kirim QR ini ke pasangan — langsung mulai kejutan ✨
+            </p>
+            <button id="download-qr-btn" class="btn-qr-download" type="button">
+              Simpan Gambar QR ⬇️
+            </button>
+          </div>
+
+          <button
+            id="start-surprise-btn"
+            class="btn-glow-pink btn-lg pulse-glow"
+            type="button"
+          >
+            <span>Tap Layar / Mulai Kejutan ✨</span>
+          </button>
+
+          <p class="entry-hint">
+            🔊 Pastikan volume menyala agar makin terasa suasananya
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+       STAGE 1: Pink Matrix Rain & Morphing Particle Countdown
+       ========================================================= -->
+    <section
+      id="stage-1"
+      class="stage"
+      aria-label="Matrix Particle Intro"
+      aria-hidden="true"
+    >
+      <canvas id="matrix-canvas" class="matrix-canvas"></canvas>
+      <div class="matrix-overlay-ui">
+        <span id="matrix-step-label" class="matrix-step-label"
+          >Menyiapkan pesan...</span
+        >
+        <button id="skip-matrix-btn" class="btn-skip-subtle" type="button">
+          Lewati ⏭
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+       STAGE 2: Interactive Apology Pop-Up (The Cute Plot Twist)
+       ========================================================= -->
+    <section
+      id="stage-2"
+      class="stage"
+      aria-label="Apology Pop-up"
+      aria-hidden="true"
+    >
+      <div class="stage-center">
+        <div class="glass-card apology-card">
+          <!-- Cute Lo-Fi Chibi Apologetic Illustration Holding Flowers (Inline SVG) -->
+          <div class="chibi-wrapper" aria-hidden="true">
+            <svg
+              class="chibi-svg"
+              viewBox="0 0 260 240"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <radialGradient id="chibiHalo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ff7eb9" stop-opacity="0.38" />
+                  <stop offset="100%" stop-color="#ff7eb9" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="sweaterGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ff99c8" />
+                  <stop offset="100%" stop-color="#ff65a3" />
+                </linearGradient>
+              </defs>
+
+              <!-- Soft glow behind chibi -->
+              <circle cx="130" cy="122" r="105" fill="url(#chibiHalo)" />
+
+              <!-- Floating sorry sweatdrop & little hearts -->
+              <g class="chibi-float-icons">
+                <path
+                  d="M204 58 C204 58 214 72 214 79 C214 85 209 89 204 89 C199 89 194 85 194 79 C194 72 204 58 204 58 Z"
+                  fill="#9be3ff"
+                />
+                <path
+                  d="M56 70 C56 64 47 62 47 69 C47 75 56 80 56 80 C56 80 65 75 65 69 C65 62 56 64 56 70 Z"
+                  fill="#ff70a6"
+                />
+                <path
+                  d="M196 112 C196 108 190 106 190 111 C190 115 196 119 196 119 C196 119 202 115 202 111 C202 106 196 108 196 112 Z"
+                  fill="#ffd166"
+                />
+              </g>
+
+              <!-- Back hair -->
+              <ellipse cx="130" cy="95" rx="60" ry="56" fill="#4a2e4b" />
+
+              <!-- Cozy sweater body -->
+              <path
+                d="M78 156 Q130 140 182 156 L194 218 Q130 228 66 218 Z"
+                fill="url(#sweaterGrad)"
+              />
+              <!-- Collar -->
+              <path
+                d="M108 150 Q130 166 152 150 Q145 144 130 146 Q115 144 108 150 Z"
+                fill="#fff3f8"
+              />
+
+              <!-- Chibi head -->
+              <ellipse cx="130" cy="98" rx="52" ry="48" fill="#ffe4d6" />
+              <!-- Ears -->
+              <circle cx="77" cy="102" r="9" fill="#ffe4d6" />
+              <circle cx="183" cy="102" r="9" fill="#ffe4d6" />
+
+              <!-- Front bangs -->
+              <path
+                d="M76 92 Q86 44 130 42 Q174 44 184 92 Q168 72 152 84 Q138 66 126 84 Q112 68 96 86 Q86 76 76 92 Z"
+                fill="#4a2e4b"
+              />
+              <!-- Cute cowlick ahoge -->
+              <path
+                d="M130 43 Q142 22 155 34 Q142 36 134 45 Z"
+                fill="#4a2e4b"
+              />
+
+              <!-- Puppy-dog apologetic eyes -->
+              <g class="chibi-eyes">
+                <!-- Left eye -->
+                <ellipse cx="107" cy="104" rx="9" ry="11" fill="#321e38" />
+                <circle cx="104" cy="100" r="3.4" fill="#ffffff" />
+                <circle cx="110" cy="108" r="1.8" fill="#ffffff" />
+                <!-- Right eye -->
+                <ellipse cx="153" cy="104" rx="9" ry="11" fill="#321e38" />
+                <circle cx="150" cy="100" r="3.4" fill="#ffffff" />
+                <circle cx="156" cy="108" r="1.8" fill="#ffffff" />
+              </g>
+
+              <!-- Worried cute eyebrows -->
+              <path
+                d="M96 89 Q106 84 115 89"
+                stroke="#4a2e4b"
+                stroke-width="2.6"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <path
+                d="M145 89 Q154 84 164 89"
+                stroke="#4a2e4b"
+                stroke-width="2.6"
+                fill="none"
+                stroke-linecap="round"
+              />
+
+              <!-- Rosy blush -->
+              <ellipse
+                cx="94"
+                cy="117"
+                rx="10"
+                ry="5.5"
+                fill="#ff8fb1"
+                opacity="0.65"
+              />
+              <ellipse
+                cx="166"
+                cy="117"
+                rx="10"
+                ry="5.5"
+                fill="#ff8fb1"
+                opacity="0.65"
+              />
+
+              <!-- Cute small pouty mouth -->
+              <path
+                d="M122 121 Q126 126 130 122 Q134 126 138 121"
+                stroke="#994c66"
+                stroke-width="2.4"
+                fill="none"
+                stroke-linecap="round"
+              />
+
+              <!-- Bouquet of flowers held in front -->
+              <g class="chibi-bouquet" transform="translate(130, 178)">
+                <!-- Bouquet paper wrap -->
+                <polygon
+                  points="-32,-4 32,-4 12,42 -12,42"
+                  fill="#fff0f6"
+                  stroke="#ffc2da"
+                  stroke-width="2"
+                />
+                <polygon points="-22,-4 22,-4 8,42 -8,42" fill="#ffe0ee" />
+                <!-- Leaves -->
+                <ellipse
+                  cx="-20"
+                  cy="-8"
+                  rx="12"
+                  ry="6"
+                  transform="rotate(-25 -20 -8)"
+                  fill="#81c784"
+                />
+                <ellipse
+                  cx="20"
+                  cy="-8"
+                  rx="12"
+                  ry="6"
+                  transform="rotate(25 20 -8)"
+                  fill="#81c784"
+                />
+                <!-- Flowers -->
+                <circle cx="-14" cy="-14" r="12" fill="#ff5d9e" />
+                <circle cx="-14" cy="-14" r="6" fill="#ff9ec7" />
+                <circle cx="14" cy="-14" r="12" fill="#ff5d9e" />
+                <circle cx="14" cy="-14" r="6" fill="#ff9ec7" />
+                <circle cx="0" cy="-24" r="13" fill="#ff3e7f" />
+                <circle cx="0" cy="-24" r="6.5" fill="#ff85b3" />
+                <circle cx="0" cy="-6" r="11" fill="#ffd166" />
+                <circle cx="0" cy="-6" r="5" fill="#fff4c4" />
+                <!-- Ribbon -->
+                <rect
+                  x="-12"
+                  y="18"
+                  width="24"
+                  height="7"
+                  rx="3.5"
+                  fill="#ff4785"
+                />
+              </g>
+
+              <!-- Cute chibi hands holding bouquet -->
+              <circle cx="102" cy="184" r="10" fill="#ffe4d6" />
+              <circle cx="158" cy="184" r="10" fill="#ffe4d6" />
+            </svg>
+          </div>
+
+          <h2 class="apology-headline">
+            Maaf Telat... Ulun Lupa Tanggal Penting Kita 🥺
+          </h2>
+          <p class="apology-subtext">
+            Kemarin sempat kelewat, tapi rasa sayang ulun ke pian nggak pernah
+            telat sedetik pun.
+          </p>
+
+          <div id="apology-actions" class="apology-actions">
+            <button id="forgive-btn" class="btn-glow-pink btn-lg" type="button">
+              Maafin &amp; Buka Kado ❤️
+            </button>
+            <button id="refuse-btn" class="btn-muted-runaway" type="button">
+              Nggak Maafin
+            </button>
+          </div>
+          <p id="runaway-tease" class="runaway-tease" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+       STAGE 3: Interactive 3D Scrapbook + Typewriter Letter
+       ========================================================= -->
+    <section
+      id="stage-3"
+      class="stage"
+      aria-label="Anniversary Letter & 3D Scrapbook"
+      aria-hidden="true"
+    >
+      <div class="stage-3-container">
+        <!-- Top Section: Typewriter Letter Card -->
+        <article id="typewriter-card" class="typewriter-card">
+          <div class="fairy-border-dots" aria-hidden="true"></div>
+          <div class="letter-header">
+            <span class="letter-stamp">💌 Special Delivery</span>
+            <span id="letter-date-badge" class="letter-date-badge"
+              >Happy Anniversary</span
+            >
+          </div>
+          <p class="letter-salutation">
+            Untuk <span id="letter-partner-name">Sayang</span>,
+          </p>
+          <p id="typewriter-output" class="typewriter-output">
+            <span id="typewriter-text"></span
+            ><span class="typewriter-cursor" aria-hidden="true">|</span>
+          </p>
+        </article>
+
+        <!-- Middle Section: Interactive 3D CSS Flipbook -->
+        <div class="flipbook-section">
+          <div class="flipbook-heading">
+            <h3>Album Kenangan Kita</h3>
+            <p>Ketuk atau geser halaman untuk membuka cerita</p>
+          </div>
+
+          <div id="flipbook-stage" class="flipbook-stage">
+            <div
+              id="flipbook"
+              class="flipbook"
+              aria-label="3D Scrapbook Flipbook"
+            >
+              <!-- Dynamically populated by app.js from CONFIG.bookPages -->
+            </div>
+          </div>
+
+          <div class="flipbook-controls">
+            <button
+              id="book-prev-btn"
+              class="btn-book-nav"
+              type="button"
+              aria-label="Halaman Sebelumnya"
+            >
+              ← Sebelumnya
+            </button>
+            <span id="book-page-indicator" class="book-page-indicator"
+              >Sampul</span
+            >
+            <button
+              id="book-next-btn"
+              class="btn-book-nav"
+              type="button"
+              aria-label="Halaman Berikutnya"
+            >
+              Berikutnya →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+       STAGE 4: Glowing Heart-Shaped Photo Mosaic (Finale)
+       ========================================================= -->
+    <section
+      id="stage-4"
+      class="stage"
+      aria-label="Heart Photo Mosaic Finale"
+      aria-hidden="true"
+    >
+      <div class="stage-4-container">
+        <header class="finale-header">
+          <span class="finale-tag">✨ Forever &amp; Always ✨</span>
+          <h2 class="finale-title">
+            Happy Anniversary, <span id="finale-partner-name">Sayang</span> ❤️
+          </h2>
+          <p id="finale-date" class="finale-date">
+            Setiap momen bersama pian membentuk hati ulun
+          </p>
+        </header>
+
+        <div id="heart-mosaic-stage" class="heart-mosaic-stage">
+          <div class="heart-aura" aria-hidden="true"></div>
+          <div
+            id="heart-sparkles"
+            class="heart-sparkles"
+            aria-hidden="true"
+          ></div>
+          <div id="heart-mosaic-grid" class="heart-mosaic-grid">
+            <!-- Photo tiles fly in & arrange on parametric heart curve -->
+          </div>
+        </div>
+
+        <p class="mosaic-hint">
+          💡 Klik foto kecil mana saja untuk melihat kenangan lebih jelas
+        </p>
+
+        <div class="finale-actions">
+          <button
+            id="back-to-book-btn"
+            class="btn-glass-secondary"
+            type="button"
+          >
+            📖 Buka Album Lagi
+          </button>
+          <button id="replay-all-btn" class="btn-glow-pink" type="button">
+            Ulangi Dari Awal ↺
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Zoom Modal for Heart Mosaic Photos -->
+    <div
+      id="photo-lightbox"
+      class="photo-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Detail Kenangan"
+    >
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-dialog">
+        <button
+          id="lightbox-close"
+          class="lightbox-close"
+          type="button"
+          aria-label="Tutup"
+        >
+          ✕
+        </button>
+        <div class="lightbox-polaroid">
+          <div class="lightbox-img-wrap">
+            <img id="lightbox-img" src="" alt="Kenangan" />
+          </div>
+          <div class="lightbox-meta">
+            <span id="lightbox-date" class="lightbox-date"></span>
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+          </div>
+        </div>
+        <div class="lightbox-nav">
+          <button
+            id="lightbox-prev"
+            class="btn-lightbox-nav"
+            type="button"
+            aria-label="Foto sebelumnya"
+          >
+            ←
+          </button>
+          <span id="lightbox-counter" class="lightbox-counter">1 / 1</span>
+          <button
+            id="lightbox-next"
+            class="btn-lightbox-nav"
+            type="button"
+            aria-label="Foto berikutnya"
+          >
+            →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/matrix-particles.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
