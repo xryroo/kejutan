@@ -1,0 +1,32 @@
+<!-- Placeholder Illustration: Stargazing Night -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="night3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14102b"/>
+      <stop offset="60%" stop-color="#2c1d4c"/>
+      <stop offset="100%" stop-color="#5a3366"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#night3)"/>
+  <circle cx="305" cy="88" r="34" fill="#ffe699"/>
+  <circle cx="319" cy="80" r="30" fill="#181233"/>
+  <g fill="#fff8d6">
+    <circle cx="65" cy="60" r="2.5"/><circle cx="135" cy="45" r="3"/><circle cx="215" cy="70" r="2"/>
+    <circle cx="95" cy="125" r="2"/><circle cx="175" cy="135" r="3.5"/><circle cx="255" cy="145" r="2"/>
+    <circle cx="345" cy="165" r="2.5"/><circle cx="48" cy="185" r="3"/><circle cx="145" cy="200" r="2"/>
+  </g>
+  <g stroke="#ff9ec7" stroke-width="1.5" stroke-dasharray="4 3" fill="none" opacity="0.8">
+    <path d="M180 120 L150 95 L120 110 L130 145 L180 185 L230 145 L240 110 L210 95 Z"/>
+  </g>
+  <g fill="#ffc7e2">
+    <circle cx="180" cy="120" r="4"/><circle cx="150" cy="95" r="4"/><circle cx="120" cy="110" r="4"/>
+    <circle cx="130" cy="145" r="4"/><circle cx="180" cy="185" r="4.5"/><circle cx="230" cy="145" r="4"/>
+    <circle cx="240" cy="110" r="4"/><circle cx="210" cy="95" r="4"/>
+  </g>
+  <line x1="55" y1="90" x2="105" y2="62" stroke="#ffe599" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M0 320 Q200 250 400 320 L400 400 L0 400 Z" fill="#1b122e"/>
+  <circle cx="180" cy="258" r="15" fill="#0d0818"/>
+  <path d="M164 275 Q180 268 196 275 L202 325 L158 325 Z" fill="#0d0818"/>
+  <circle cx="218" cy="264" r="14" fill="#0d0818"/>
+  <path d="M202 280 Q218 273 234 280 L238 325 L198 325 Z" fill="#0d0818"/>
+</svg>

@@ -1,0 +1,23 @@
+<!-- Placeholder Illustration: City Lights & Ferris Wheel -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="city9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191336"/>
+      <stop offset="100%" stop-color="#4d265e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#city9)"/>
+  <circle cx="200" cy="175" r="95" stroke="#ff9ec7" stroke-width="4" fill="none"/>
+  <circle cx="200" cy="175" r="78" stroke="#ffd97d" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+  <line x1="200" y1="175" x2="150" y2="335" stroke="#ffb3d9" stroke-width="5"/>
+  <line x1="200" y1="175" x2="250" y2="335" stroke="#ffb3d9" stroke-width="5"/>
+  <g fill="#ffe699">
+    <circle cx="200" cy="80" r="9"/><circle cx="295" cy="175" r="9"/><circle cx="105" cy="175" r="9"/>
+    <circle cx="267" cy="108" r="9"/><circle cx="133" cy="108" r="9"/>
+    <circle cx="267" cy="242" r="9"/><circle cx="133" cy="242" r="9"/>
+  </g>
+  <rect x="20" y="285" width="48" height="115" fill="#130d29"/>
+  <rect x="75" y="255" width="40" height="145" fill="#1b1236"/>
+  <rect x="290" y="265" width="45" height="135" fill="#1b1236"/>
+  <rect x="342" y="290" width="42" height="110" fill="#130d29"/>
+</svg>

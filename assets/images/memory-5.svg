@@ -1,0 +1,24 @@
+<!-- Placeholder Illustration: Happy Anniversary Cake -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a163b"/>
+      <stop offset="100%" stop-color="#4e2359"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg5)"/>
+  <circle cx="70" cy="95" r="24" fill="#ff7eb9" opacity="0.22"/>
+  <circle cx="330" cy="85" r="32" fill="#ffd97d" opacity="0.2"/>
+  <circle cx="120" cy="175" r="18" fill="#ffd97d" opacity="0.18"/>
+  <circle cx="305" cy="200" r="22" fill="#ff7eb9" opacity="0.22"/>
+  <ellipse cx="200" cy="318" rx="125" ry="22" fill="#fce8f1"/>
+  <rect x="115" y="238" width="170" height="75" rx="16" fill="#ff9cc7"/>
+  <rect x="140" y="178" width="120" height="62" rx="14" fill="#ffc4de"/>
+  <path d="M140 182 Q155 205 170 186 Q185 208 200 186 Q215 208 230 186 Q245 205 260 182 L260 175 L140 175 Z" fill="#fff7fb"/>
+  <path d="M115 242 Q135 268 155 245 Q175 270 195 245 Q215 270 235 245 Q255 268 285 242 L285 235 L115 235 Z" fill="#fff7fb"/>
+  <rect x="194" y="132" width="12" height="44" rx="4" fill="#ffe599"/>
+  <path d="M200 100 Q212 118 200 130 Q188 118 200 100 Z" fill="#ffae42"/>
+  <path d="M200 108 Q206 119 200 127 Q194 119 200 108 Z" fill="#fff7cc"/>
+  <path d="M150 280 C150 272 138 270 138 279 C138 287 150 294 150 294 C150 294 162 287 162 279 C162 270 150 272 150 280 Z" fill="#ff4785"/>
+  <path d="M250 280 C250 272 238 270 238 279 C238 287 250 294 250 294 C250 294 262 287 262 279 C262 270 250 272 250 280 Z" fill="#ff4785"/>
+</svg>

@@ -1,0 +1,14 @@
+<!-- Placeholder Illustration: Picnic & Polaroids -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#e8f7ee"/>
+  <path d="M0 245 Q200 200 400 245 L400 400 L0 400 Z" fill="#b7e4c7"/>
+  <polygon points="85,295 315,295 355,375 45,375" fill="#ff9ec7"/>
+  <polygon points="145,295 255,295 275,375 125,375" fill="#ffd6e8" opacity="0.65"/>
+  <rect x="155" y="250" width="90" height="52" rx="10" fill="#d49b6a"/>
+  <path d="M168 250 Q200 205 232 250" stroke="#a87043" stroke-width="6" fill="none"/>
+  <line x1="125" y1="145" x2="155" y2="250" stroke="#7c5e78" stroke-width="2"/>
+  <line x1="275" y1="135" x2="245" y2="250" stroke="#7c5e78" stroke-width="2"/>
+  <ellipse cx="122" cy="115" rx="28" ry="34" fill="#ff6b9e"/>
+  <ellipse cx="278" cy="105" rx="28" ry="34" fill="#ffd166"/>
+  <ellipse cx="200" cy="95" rx="30" ry="36" fill="#ff9cc2"/>
+</svg>

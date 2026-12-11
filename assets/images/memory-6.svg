@@ -1,0 +1,19 @@
+<!-- Placeholder Illustration: Cozy Movie Night -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#23193b"/>
+  <rect x="65" y="55" width="270" height="165" rx="14" fill="#ffe6f2"/>
+  <rect x="75" y="65" width="250" height="145" rx="8" fill="#ff9cc7"/>
+  <path d="M200 116 C200 100 175 96 175 116 C175 135 200 152 200 152 C200 152 225 135 225 116 C225 96 200 100 200 116 Z" fill="#fff5fa"/>
+  <path d="M168 285 L232 285 L222 352 L178 352 Z" fill="#ff5d8f"/>
+  <rect x="184" y="285" width="12" height="67" fill="#fff"/>
+  <rect x="208" y="285" width="12" height="67" fill="#fff"/>
+  <g fill="#fff2b2">
+    <circle cx="178" cy="280" r="12"/><circle cx="195" cy="272" r="14"/>
+    <circle cx="215" cy="276" r="13"/><circle cx="225" cy="284" r="10"/>
+  </g>
+  <path d="M0 30 Q200 60 400 30" stroke="#ffd97d" stroke-width="2" fill="none"/>
+  <circle cx="80" cy="40" r="5" fill="#ffe699"/>
+  <circle cx="160" cy="46" r="5" fill="#ffb3d9"/>
+  <circle cx="240" cy="46" r="5" fill="#ffe699"/>
+  <circle cx="320" cy="40" r="5" fill="#ffb3d9"/>
+</svg>
